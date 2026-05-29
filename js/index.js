@@ -110,3 +110,78 @@ document.addEventListener("DOMContentLoaded", function () {
             evt.currentTarget.classList.add("active");
         }
 
+
+
+
+
+
+    //   script for accordion in mobile view for tab section
+
+        function toggleAccordion(element) {
+
+            const currentItem = element.parentElement;
+            const currentBody = currentItem.querySelector(".accordion-body");
+
+            // Check if current accordion is already open
+            const isActive = currentItem.classList.contains("active");
+
+            // Close all accordions
+            document.querySelectorAll(".accordion-item").forEach((item) => {
+
+                item.classList.remove("active");
+
+                item.querySelector(".accordion-body")
+                    .classList.remove("active");
+            });
+
+            // If clicked accordion was closed, open it
+            // If already open, it stays closed
+            if (!isActive) {
+
+                currentItem.classList.add("active");
+                currentBody.classList.add("active");
+            }
+        }
+   
+
+
+//   Updated script for tab section to handle circle colors and active states more robustly
+                function openTab(evt, trailName) {
+            // 1. Hide all tab contents
+            const tabContent = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < tabContent.length; i++) {
+                tabContent[i].classList.remove("active");
+                tabContent[i].style.display = "none";
+            }
+
+            // 2. Handle Tab Headers and Reset Circle Colors
+            const tabLinks = document.getElementsByClassName("tab-item");
+            for (let i = 0; i < tabLinks.length; i++) {
+                tabLinks[i].classList.remove("active");
+
+                const circle = tabLinks[i].querySelector('.circle');
+                if (circle) {
+                    // REMOVE both green and navy, then add blue as the default "off" state
+                    circle.classList.remove('green', 'navy');
+                    circle.classList.add('blue');
+                }
+            }
+
+            // 3. Activate the clicked tab
+            const selectedTab = evt.currentTarget;
+            selectedTab.classList.add("active");
+
+            const activeCircle = selectedTab.querySelector('.circle');
+            if (activeCircle) {
+                // REMOVE blue and navy, then add green as the "on" state
+                activeCircle.classList.remove('blue', 'navy');
+                activeCircle.classList.add('green');
+            }
+
+            // 4. Show the corresponding content
+            const target = document.getElementById(trailName);
+            if (target) {
+                target.style.display = "block";
+                target.classList.add("active");
+            }
+        } 

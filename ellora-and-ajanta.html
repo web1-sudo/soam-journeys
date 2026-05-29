@@ -70,6 +70,39 @@
         rel="stylesheet">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .design-title {
+            margin: 0 0 20px;
+            font-size: 52px;
+            font-weight: 400;
+            line-height: 48px;
+            letter-spacing: -2px;
+        }
+
+        .contact-panel img {
+            position: absolute;
+            right: 20px;
+            bottom: 0px;
+            width: 100%;
+            max-width: 332px;
+            height: 405px;
+            object-fit: contain;
+        }
+
+        .our-trips-banner-bg {
+            background-repeat: no-repeat;
+        }
+
+        .line-border {
+            height: 1px;
+            background-color: #214FA9;
+            margin: 35px 0 70px 0;
+            width: 100%;
+            border: none;
+        }
+    </style>
+
     <style>
         :root {
             --primary-blue: #5d87b1;
@@ -82,7 +115,7 @@
 
         .itinerary-container {
             max-width: 1770px;
-            margin: 0 auto;
+            margin: 0 0 100px auto;
             height: 100%;
 
 
@@ -91,28 +124,28 @@
         /* Tabs Header */
         .tabs-header {
             display: flex;
-            border-bottom: 2px solid #214FA9;
+            /* border-bottom: 2px solid #214FA9; */
         }
 
         .tab-item {
-            flex: 1;
-            padding: 20px;
+            flex: 0 1 330px;
+
             text-align: left;
             cursor: pointer;
             transition: 0.3s;
-            border-right: 1px solid #eee;
+
             opacity: 0.6;
             width: 230px;
-            height: 247px;
-            margin-bottom: 50px;
+            height: auto;
+
         }
 
         .tab-item.active {
             opacity: 1;
             background-color: var(--bg-light);
             width: 230px;
-            height: 247px;
-            margin-bottom: 50px;
+            height: auto;
+
         }
 
         .circle-div {
@@ -130,15 +163,18 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
-            font-size: 40px;
+            justify-content: flex-start;
+            font-size: 42px;
             font-weight: 400;
             margin-bottom: 10px;
+            padding-top: 5px;
         }
 
         .circle span {
-            font-size: 10px;
+            font-size: 16px;
             font-weight: normal;
+            line-height: 7px;
+            letter-spacing: 0px;
         }
 
         .green {
@@ -155,19 +191,23 @@
 
         .content-tab {
             width: 100%;
-            max-width: 230px;
+            max-width: 240px;
         }
 
         .tab-item h3 {
             font-size: 24px;
-            color: #2c5282;
-            margin: 5px 0;
+            color: #214FA9;
+            margin: 18px 0 10px 0;
             font-weight: bold;
+            line-height: 32px;
+            letter-spacing: -2%;
         }
 
         .tab-item p {
             font-size: 16px;
             color: #214FA9;
+            line-height: 24px;
+            letter-spacing: -2%;
         }
 
         /* Content Area */
@@ -184,62 +224,6 @@
             display: block;
         }
 
-        .day-row {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 30px;
-            position: relative;
-        }
-
-        /* Day timeline line */
-        .day-row:not(:last-child)::after {
-            content: '';
-            position: absolute;
-            left: 50px;
-            top: 100px;
-            width: 2px;
-            height: 35px;
-            background-color: var(--primary-blue);
-        }
-
-        .img-box img {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #fff;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            margin-right: 20px;
-        }
-
-        .details h4 {
-            color: #2c5282;
-            margin: 0 0 5px 0;
-            font-size: 20px;
-            font-weight: bold;
-        }
-
-        .details p {
-            margin: 5px 0;
-            font-size: 18px;
-            line-height: 24px;
-            color: #214FA9;
-            letter-spacing: -2%;
-        }
-
-        .stay {
-            color: #2c5282;
-            font-size: 18px;
-            line-height: 24px;
-            letter-spacing: -2%;
-            margin-top: 20px;
-        }
-
-        .return {
-            font-weight: bold;
-            color: #2c5282;
-            margin-top: 10px;
-        }
 
         /* Responsive */
         @media (max-width: 768px) {
@@ -258,18 +242,26 @@
         }
 
         .contact-panel h2 {
-            margin-bottom: 26px;
+            margin-bottom: 15px;
             color: #ffffff;
             font-size: 29px;
             line-height: 42px;
+        }
+
+        .contact-panel img {
+            width: 100%;
+            max-width: 332px;
+            margin: auto;
+
+            right: 100px;
         }
     </style>
 
 
     <style>
         /* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+       RESPONSIVE DESIGN
+    ========================================= */
 
         /* ---------- Large Laptop ---------- */
         @media (max-width: 1400px) {
@@ -365,7 +357,7 @@
             }
 
             .contact-panel img {
-                max-width: 300px;
+                max-width: 332px;
                 width: 100%;
             }
         }
@@ -405,6 +397,7 @@
             .tabs-header {
                 flex-direction: column;
                 gap: 15px;
+                display: none;
             }
 
             .tab-item,
@@ -420,15 +413,16 @@
             .circle-div {
                 width: 100%;
                 height: auto;
-                display: flex;
+                display: contents;
                 align-items: center;
                 padding-bottom: 15px;
+                border-bottom: none;
             }
 
             .circle {
                 width: 80px;
                 height: 80px;
-                font-size: 30px;
+                font-size: 20px;
             }
 
             .tab-item h3 {
@@ -498,16 +492,11 @@
 
             .contact-panel img {
                 width: 100%;
-                max-width: 260px;
+                max-width: 332px;
                 margin: auto;
             }
 
-            .footer-top,
-            .footer-bottom {
-                flex-direction: column;
-                gap: 15px;
-                text-align: center;
-            }
+
 
             .social-links {
                 justify-content: center;
@@ -531,16 +520,47 @@
             .our-trips-banner-heading {
                 font-size: 24px;
                 line-height: 34px;
+                text-align: center;
             }
 
             .design-title {
-                font-size: 18px;
+                font-size: 30px;
+                text-align: center;
+                margin: 0 0 8px;
             }
 
             .circle {
-                width: 70px;
+                width: 90px;
                 height: 70px;
-                font-size: 26px;
+                font-size: 20px;
+                padding-top: 10px;
+            }
+
+            .circle-third {
+                width: 90px;
+                height: 75px !important;
+                font-size: 20px;
+                padding-top: 10px;
+            }
+
+            .timeline-image img {
+                max-width: 83px;
+            }
+
+            .circle span {
+                font-size: 12px;
+            }
+
+            .accordion-header {
+                padding: 10px;
+            }
+
+            .content-tab h3 {
+                font-size: 18px;
+            }
+
+            .content-tab p {
+                font-size: 12px;
             }
 
             .tab-item h3 {
@@ -555,9 +575,252 @@
                 font-size: 22px;
                 line-height: 32px;
             }
+
+            .box-baner-content {
+                left: 0px;
+            }
+
+            .our-trips-banner-bg {
+                display: none;
+            }
+
+            .contact-panel img {
+                width: 100%;
+                max-width: 332px;
+                margin: auto;
+                position: relative;
+                right: 0px;
+            }
         }
     </style>
 
+
+    <style>
+        .timeline-wrapper {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 42px;
+            position: relative;
+        }
+
+        /* Left Image */
+        .timeline-image {
+            width: 100px;
+            height: 100px;
+            min-width: 68px;
+            border-radius: 50%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .timeline-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Vertical Line */
+        .timeline-content {
+            position: relative;
+            padding-left: 24px;
+            border-left: 1px solid #214FA9;
+        }
+
+        /* Blue Dot */
+        .timeline-content::before {
+            content: "";
+            position: absolute;
+            left: -4px;
+            top: 50px;
+            width: 8px;
+            height: 8px;
+            background: #214FA9;
+            border-radius: 50%;
+        }
+
+        /* Heading */
+        .timeline-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #214FA9;
+            margin-bottom: 10px;
+        }
+
+        /* Paragraph */
+        .timeline-text {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 24px;
+            color: #214FA9;
+            margin-bottom: 20px;
+            letter-spacing: -2%;
+        }
+
+        .timeline-stay {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 24px;
+            color: #214FA9;
+            margin-bottom: 0px;
+            letter-spacing: -2%;
+        }
+
+        .timeline-stay strong {
+            font-weight: 700;
+            margin-bottom: 0px !important;
+        }
+
+        /* Responsive */
+        @media (max-width:768px) {
+
+            .timeline-item {
+                gap: 15px;
+            }
+
+            .timeline-image {
+                width: 58px;
+                height: 58px;
+                min-width: 58px;
+            }
+
+            .timeline-title {
+                font-size: 15px;
+            }
+
+            .timeline-text {
+                font-size: 13px;
+            }
+
+            .timeline-content {
+                padding-left: 18px;
+            }
+        }
+
+        @media (max-width:480px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .timeline-item {
+                gap: 12px;
+            }
+
+            .timeline-image {
+                width: 52px;
+                height: 52px;
+                min-width: 52px;
+            }
+
+            .timeline-title {
+                font-size: 14px;
+            }
+
+            .timeline-text {
+                font-size: 12px;
+                line-height: 1.6;
+            }
+        }
+    </style>
+
+    <style>
+        /* =========================
+           MOBILE VIEW DESIGN
+        ========================= */
+
+        @media (max-width: 767px) {
+
+            .timeline-item {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                margin-bottom: 45px;
+            }
+
+            /* IMAGE */
+
+            .timeline-image {
+                width: 90px;
+                height: 90px;
+                min-width: 90px;
+                border-radius: 50%;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            }
+
+            .timeline-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            /* REMOVE LINE */
+
+            .timeline-content {
+                border-left: none;
+                padding-left: 0;
+                width: 100%;
+            }
+
+            /* REMOVE BLUE DOT */
+
+            .timeline-content::before {
+                display: none;
+            }
+
+            /* TITLE */
+
+            .timeline-title {
+                font-size: 18px;
+                line-height: 1.5;
+                margin-bottom: 14px;
+                color: #214FA9;
+                font-weight: 700;
+            }
+
+            /* TEXT */
+
+            .timeline-text {
+                font-size: 15px;
+                line-height: 2;
+                color: #214FA9;
+                margin-bottom: 10px;
+            }
+
+            .timeline-text strong {
+                font-weight: 700;
+            }
+        }
+
+        /* =========================
+           SMALL MOBILE
+        ========================= */
+
+        @media (max-width: 480px) {
+
+            .timeline-image {
+                width: 82px;
+                height: 82px;
+                min-width: 82px;
+            }
+
+            .timeline-title {
+                font-size: 17px;
+            }
+
+            .timeline-text {
+                font-size: 14px;
+                line-height: 1.9;
+            }
+        }
+    </style>
 
 </head>
 
@@ -568,39 +831,174 @@
                 <a class="navbar-brand soam-brand" href="index.html" aria-label="SOAM Journeys home">
                     <img src="images/logo.svg" alt="SOAM Journeys" width="118" height="75">
                 </a>
+
                 <a class="soam-expert-badge soam-expert-badge-mobile" href="index.html#contact"
                     aria-label="Maharashtra and Goa Tour Experts">
                     <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109" height="66">
                 </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false"
+
+                <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button> -->
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
                     aria-label="Toggle navigation">
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
-                <div class="collapse navbar-collapse soam-nav-collapse" id="primaryNavigation">
+
+                <!-- <div class="collapse navbar-collapse soam-nav-collapse" id="primaryNavigation"> -->
+                <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav soam-nav-links">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="index.html#why-us">Why Us</a></li>
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="our-trips.html">Our
-                                Trips</a></li>
-                        <li class="nav-item"><a class="nav-link" href="index.html#itinerary">Itinerary</a></li>
-                        <li class="nav-item"><a class="nav-link" href="index.html#for">Who's it for?</a></li>
-                        <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <!-- <li class="nav-item dropdown d-lg-block d-none">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Destinations
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="forts-and-sahyadri.html">Fort and Sahyadri</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="ellora-and-ajanta.html">Ellora and Ajanta</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="hill-stations.html">Hill Stations</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="konkan-coast.html">Konkan Coast</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="nashik.html">Nashik</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="pilgrimage.html">Pilgrimage</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="goa.html">Goa</a></li>
+    
+                                </ul>
+                            </li> -->
+
+
+
+                        <li class="nav-item dropdown d-lg-block d-none soam-destination-dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Destinations
+                            </a>
+
+                            <!-- Custom Mega Dropdown -->
+                            <div class="dropdown-menu soam-mega-menu border-0" aria-labelledby="navbarDropdown">
+
+                                <div class="container">
+                                    <div class="row justify-content-center">
+
+                                        <!-- Column 1 -->
+                                        <div class="col-lg-4">
+                                            <a href="forts-and-sahyadri.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/1.png" alt="">
+                                                <span>Forts & Sahyadri</span>
+                                            </a>
+
+                                            <a href="konkan-coast.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/4.png" alt="">
+                                                <span>Konkan Coast</span>
+                                            </a>
+
+                                            <a href="goa.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/7.png" alt="">
+                                                <span>Goa</span>
+                                            </a>
+                                        </div>
+
+                                        <!-- Column 2 -->
+                                        <div class="col-lg-4">
+                                            <a href="ellora-and-ajanta.html" class="soam-destination-item active">
+                                                <img src="images/dropdoun/2.png" alt="">
+                                                <span>Ellora & Ajanta</span>
+                                            </a>
+
+                                            <a href="nashik.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/5.png" alt="">
+                                                <span>Nashik Wine</span>
+                                            </a>
+                                        </div>
+
+                                        <!-- Column 3 -->
+                                        <div class="col-lg-4">
+                                            <a href="hill-stations.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/3.png" alt="">
+                                                <span>Hill Stations</span>
+                                            </a>
+
+                                            <a href="pilgrimage.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/6.png" alt="">
+                                                <span>Pilgrimage</span>
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="forts-and-sahyadri.html">Fort
+                                and
+                                Sahyadri</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link active"
+                                href="ellora-and-ajanta.html">Ellora
+                                and
+                                Ajanta</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="hill-stations.html">Hill
+                                Stations</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="konkan-coast.html">Konkan
+                                Coast</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="nashik.html">Nashik</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="pilgrimage.html">Pilgrimage</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="goa.html">Goa</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item">
+                            <a class="soam-expert-badge soam-expert-badge-desktop" href="index.html#contact"
+                                aria-label="Maharashtra and Goa Tour Experts">
+                                <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109"
+                                    height="66">
+                            </a>
+                        </li>
+
+
+
+
                     </ul>
-                    <a class="soam-expert-badge soam-expert-badge-desktop" href="index.html#contact"
-                        aria-label="Maharashtra and Goa Tour Experts">
-                        <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109"
-                            height="66">
-                    </a>
+
+
                 </div>
             </div>
         </nav>
     </header>
 
-
-
-    <section>
-        <div class="our-trips-banner-bg" style="background-image: url(./images/Innerpages1.png);"></div>
+    <section class="d-none d-lg-block">
+        <div class="our-trips-banner-bg" style="background-image: url(./images/Innerpages1.jpg);"></div>
         <div class="container position-absolute">
             <div class="position-relative box-baner-content">
                 <div class="design-title">
@@ -616,12 +1014,34 @@
             </div>
         </div>
     </section>
+    <section class="d-block d-lg-none" style="margin-top: 100px;">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-4">
+                    <div class="design-title">
+                        Ellora & Ajanta
+                    </div>
+                    <h1 class="our-trips-banner-heading">
+                        UNESCO World Heritage -
+                        Ancient Caves of the Deccan
+                    </h1>
 
+                </div>
+                <div class="col-md-6">
+                    <img src="images/trip-caves.png" alt="Ellora and Ajanta" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Desktop Tabs + Mobile Accordion -->
     <div class="container">
         <div class="itinerary-container">
-            <div class="tabs-header">
-                <div class="tab-item active" onclick="openTab(event, 'trail1')">
 
+            <!-- Desktop Tabs -->
+            <div class="tabs-header desktop-tabs">
+                <div class="tab-item active" onclick="openTab(event, 'trail1')">
                     <div class="circle-div">
                         <div class="circle green">2 <span>Nights</span></div>
 
@@ -635,170 +1055,710 @@
                     </div>
 
                 </div>
+
                 <div class="tab-item" onclick="openTab(event, 'trail2')">
+
                     <div class="circle-div">
                         <div class="circle blue">3 <span>Nights</span></div>
                     </div>
+
                     <div class="content-tab">
-                        <h3>Ellora & Ajanta-Twin UNESCO Wonder</h3>
-                        <p>World heritage highlight package |Corporate and educational groups</p>
+                        <h3>Ellora & Ajanta - <br> Twin UNESCO Wonder</h3>
+                        <p>World heritage highlight package | Corporate and educational groups</p>
                     </div>
 
                 </div>
+
                 <div class="tab-item" onclick="openTab(event, 'trail3')">
 
                     <div class="circle-div">
                         <div class="circle navy">4 <span>Nights</span></div>
                     </div>
 
-
                     <div class="content-tab">
-                        <h3>Deccan Heritage
-                            Grand Tour</h3>
-                        <p>Premium heritage circuit | Ideal for
-                            NRI groups & inbound international</p>
+                        <h3>Deccan Heritage Grand Tour</h3>
+                        <p>Premium heritage circuit | Ideal for NRI groups & inbound international</p>
                     </div>
 
                 </div>
             </div>
 
-            <div class="content-wrapper">
-                <div id="trail1" class="tab-content active">
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(5).png" alt="Raigad"></div>
-                        <div class="details">
-                            <h4>Day 1 - Activity / Highlights</h4>
-                            <p>
+            <hr class="line-border">
+
+            <!-- Desktop Tab Content -->
+            <div class="desktop-content">
+
+                <div id="trail1" class="tab-content " style="display: block;">
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/image(6).png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 1 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Pune Aurangabad. Check-in. Bibi Ka Maqbara (Taj of Deccan) in the evening.
                             </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad</p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(7).png" alt="Pratapgad"></div>
-                        <div class="details">
-                            <h4>Day 2 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e2.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 2 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Full day Ellora Caves - UNESCO World Heritage. Kailasa Temple (Cave 16), Buddhist, Jain
                                 & Hindu caves. Expert guide
                                 recommended.
                             </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad</p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Sajjangad"></div>
-                        <div class="details">
-                            <h4>Day 3 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e3.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 3 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Aurangabad Caves (AM) → Panchakki water mill
                             </p>
-                            <p class="return">Return to Pune post-lunch</p>
+
+                            <p class="timeline-stay">
+                                <strong>Return to Pune post-lunch</strong>
+                            </p>
+
                         </div>
+
                     </div>
+
                 </div>
 
                 <div id="trail2" class="tab-content">
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(5).png" alt="Sinhagad"></div>
-                        <div class="details">
-                            <h4>Day 1 - Activity / Highlights</h4>
-                            <p>Pune→ Aurangabad. Bibi Ka Maqbara, Aurangabad Caves.
-                            </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad</p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/image(5).png" alt="">
                         </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 1 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
+                                Pune→ Aurangabad. Bibi Ka Maqbara, Aurangabad Caves.
+                            </p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
+                        </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(7).png" alt="Sinhagad"></div>
-                        <div class="details">
-                            <h4>Day 2 - Activity / Highlights</h4>
-                            <p>Full day Ellora Caves - all three religion sections. Daulatabad Aurangabad Fort and route
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/image(7).png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 2 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
+                                Full day Ellora Caves - all three religion sections. Daulatabad Aurangabad Fort and
+                                route
                                 back
                             </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad </p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Sinhagad"></div>
-                        <div class="details">
-                            <h4>Day 3 - Activity / Highlights</h4>
-                            <p>Early start Ajanta Caves (2.5 hrs from Aurangabad). Ancient Buddhist paintings & cave
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e6.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 3 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
+                                Early start Ajanta Caves (2.5 hrs from Aurangabad). Ancient Buddhist paintings & cave
                                 sculptures.
                             </p>
-                            <p class="stay"><strong>Return to Aurangabad</strong> </p>
-                        </div>
-                    </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Sinhagad"></div>
-                        <div class="details">
-                            <h4>Day 4 - Activity / Highlights</h4>
-                            <p>Lonar Crater Lake (optional)
 
+                            <p class="timeline-stay">
+                                <strong>Return to Aurangabad</strong>
                             </p>
-                            <p class="stay"><strong>Return to Pune</strong></p>
-                        </div>
-                    </div>
 
+                        </div>
+
+                    </div>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e7.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 4 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
+                                Lonar Crater Lake (optional)
+                            </p>
+
+                            <p class="timeline-stay">
+                                <strong>Return to Pune</strong>
+                            </p>
+
+                        </div>
+
+                    </div>
                 </div>
 
                 <div id="trail3" class="tab-content">
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(5).png" alt="Daulatabad"></div>
-                        <div class="details">
-                            <h4>Day 1 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e8.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 1 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Pune Nashik and route Aurangabad. Bibi Ka Maqbara evening.
                             </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad</p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(7).png" alt="Daulatabad"></div>
-                        <div class="details">
-                            <h4>Day 2 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e9.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 2 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Ellora Caves - full day with expert guide. Light & sound show Aurangabad evening
                                 (seasonal).
                             </p>
-                            <p class="stay"><strong>Overnight Stay</strong> - Aurangabad</p>
+
+                            <p class="timeline-stay">
+                                <strong>Overnight Stay</strong> - Aurangabad
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Daulatabad"></div>
-                        <div class="details">
-                            <h4>Day 3 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e10.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 3 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Ajanta Caves - early start, full exploration. Lonar Crater en route back.
                             </p>
-                            <p class="stay"><strong>Return to Aurangabad</strong> </p>
+
+                            <p class="timeline-stay">
+                                <strong>Return to Aurangabad</strong>
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Daulatabad"></div>
-                        <div class="details">
-                            <h4>Day 4 - Activity / Highlights</h4>
-                            <p>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e11.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 4 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Daulatabad Fort → Khuldabad (Aurangzeb tomb)→ Paithan (Jayakwadi Dam, Nath Sagar).
                             </p>
-                            <p class="stay"><strong>Aurangabad/Nashik</strong> </p>
-                        </div>
-                    </div>
 
-                    <div class="day-row">
-                        <div class="img-box"><img src="images/image(8).png" alt="Daulatabad"></div>
-                        <div class="details">
-                            <h4>Day 5 - Activity / Highlights</h4>
-                            <p>
+                            <p class="timeline-stay">
+                                <strong>Aurangabad/Nashik</strong>
+                            </p>
+
+                        </div>
+
+                    </div>
+                    <div class="timeline-item">
+
+                        <div class="timeline-image">
+                            <img src="images/e12.png" alt="">
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <h3 class="timeline-title">
+                                Day 5 - Activity / Highlights
+                            </h3>
+
+                            <p class="timeline-text">
                                 Nashik-Trimbakeshwar Jyotirlinga, Panchvati, Tapovan
                             </p>
-                            <p class="stay"><strong>Return to Pune</strong> </p>
+
+                            <p class="timeline-stay">
+                                <strong>Return to Pune</strong>
+                            </p>
+
                         </div>
+
                     </div>
                 </div>
-            </div>
-        </div>
 
+            </div>
+
+            <!-- Mobile Accordion -->
+            <div class="mobile-accordion">
+
+                <!-- Accordion Item 1 -->
+                <div class="accordion-item">
+
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <div class="accordion-left">
+
+                            <div class="circle-div">
+                                <div class="circle blue">2 <span>Nights</span></div>
+
+                            </div>
+
+                            <div class="content-tab">
+                                <h3>Ellora Caves Explorer</h3>
+
+                                <p>Cultural & heritage travellers |
+                                    Expert guide: Mandatory for depth</p>
+                            </div>
+
+                        </div>
+
+                        <span class="accordion-icon">+</span>
+                    </div>
+
+                    <div class="accordion-body ">
+
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/image(6).png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 1 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Pune Aurangabad. Check-in. Bibi Ka Maqbara (Taj of Deccan) in the evening.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e2.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 2 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Full day Ellora Caves - UNESCO World Heritage. Kailasa Temple (Cave 16), Buddhist,
+                                    Jain
+                                    & Hindu caves. Expert guide
+                                    recommended.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e3.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 3 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Aurangabad Caves (AM) → Panchakki water mill
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Return to Pune post-lunch</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+                <!-- Accordion Item 2 -->
+                <div class="accordion-item">
+
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <div class="accordion-left">
+
+                            <div class="circle circle-secamd blue">
+                                3 <span>Nights</span>
+                            </div>
+
+                            <div class="accordion-text">
+                                <h3>Ellora & Ajanta-Twin UNESCO Wonder</h3>
+                                <p>World heritage highlight package</p>
+                            </div>
+
+                        </div>
+
+                        <span class="accordion-icon">+</span>
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/image(5).png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 1 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Pune→ Aurangabad. Bibi Ka Maqbara, Aurangabad Caves.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/image(7).png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 2 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Full day Ellora Caves - all three religion sections. Daulatabad Aurangabad Fort and
+                                    route
+                                    back
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e6.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 3 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Early start Ajanta Caves (2.5 hrs from Aurangabad). Ancient Buddhist paintings &
+                                    cave
+                                    sculptures.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Return to Aurangabad</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e7.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 4 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Lonar Crater Lake (optional)
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Return to Pune</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Accordion Item 3 -->
+                <div class="accordion-item">
+
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <div class="accordion-left">
+
+                            <div class="circle circle-third navy">
+                                4 <span>Nights</span>
+                            </div>
+
+                            <div class="accordion-text">
+                                <h3>Deccan Heritage Grand Tour</h3>
+                                <p>Premium heritage circuit</p>
+                            </div>
+
+                        </div>
+
+                        <span class="accordion-icon">+</span>
+                    </div>
+
+                    <div class="accordion-body">
+
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e8.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 1 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Pune Nashik and route Aurangabad. Bibi Ka Maqbara evening.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e9.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 2 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Ellora Caves - full day with expert guide. Light & sound show Aurangabad evening
+                                    (seasonal).
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Overnight Stay</strong> - Aurangabad
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e10.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 3 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Ajanta Caves - early start, full exploration. Lonar Crater en route back.
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Return to Aurangabad</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e11.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 4 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Daulatabad Fort → Khuldabad (Aurangzeb tomb)→ Paithan (Jayakwadi Dam, Nath Sagar).
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Aurangabad/Nashik</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+                        <div class="timeline-item">
+
+                            <div class="timeline-image">
+                                <img src="images/e12.png" alt="">
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <h3 class="timeline-title">
+                                    Day 5 - Activity / Highlights
+                                </h3>
+
+                                <p class="timeline-text">
+                                    Nashik-Trimbakeshwar Jyotirlinga, Panchvati, Tapovan
+                                </p>
+
+                                <p class="timeline-stay">
+                                    <strong>Return to Pune</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
     </div>
+
 
     <section class="contact-cta mt-5" id="contact">
         <div class="container contact-panel">
@@ -826,59 +1786,31 @@
             <div class="footer-bottom">
                 <p>A joint venture of 18 Travels Pvt. Ltd. and Remarkable Journeys Pvt. Ltd.</p>
                 <p>Copyright <span id="year"></span> Soam Journeys. All Rights Reserved. <a href="#">Privacy Policy</a>
-                    | <a href="#">Terms &amp; Conditions</a></p>
+                    <span style="opacity: 0.3;"> | </span> <a href="#">Terms &amp; Conditions</a>
+                </p>
                 <div class="social-links">
-                    <a href="#" aria-label="Instagram"><img src="images/instagram-circle 1.png" alt=""></a>
-                    <a href="#" aria-label="Facebook"><img src="images/facebook 1.png" alt=""></a>
-                    <a href="#" aria-label="Youtube"><img src="images/youtube-circle 1.png" alt=""></a>
-                    <a href="#" aria-label="LinkedIn"><img src="images/linkedin-circle 1.png" alt=""></a>
+                    <a href="https://www.instagram.com/soamjourneys/" target="_blank" aria-label="Instagram"><img
+                            src="images/instagram-circle 1.png" alt=""></a>
+                    <a href="https://www.facebook.com/share/1BEmxJTWU9/
+" target="_blank" aria-label="Facebook"><img src="images/facebook 1.png" alt=""></a>
+                    <a href="#" target="_blank" aria-label="Youtube"><img src="images/youtube-circle 1.png" alt=""></a>
+                    <a href="https://www.linkedin.com/company/soam-journeys/?viewAsMember=true" target="_blank"
+                        aria-label="LinkedIn"><img src="images/linkedin-circle 1.png" alt=""></a>
                 </div>
             </div>
         </div>
     </footer>
 
+
+
+    <script src="js/jquery-4.0.0.min.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
-    <script>
-        function openTab(evt, trailName) {
-            // 1. Hide all tab contents
-            const tabContent = document.getElementsByClassName("tab-content");
-            for (let i = 0; i < tabContent.length; i++) {
-                tabContent[i].classList.remove("active");
-                tabContent[i].style.display = "none";
-            }
 
-            // 2. Handle Tab Headers and Reset Circle Colors
-            const tabLinks = document.getElementsByClassName("tab-item");
-            for (let i = 0; i < tabLinks.length; i++) {
-                tabLinks[i].classList.remove("active");
+    <script src="js/index.js"></script>
 
-                const circle = tabLinks[i].querySelector('.circle');
-                if (circle) {
-                    // REMOVE both green and navy, then add blue as the default "off" state
-                    circle.classList.remove('green', 'navy');
-                    circle.classList.add('blue');
-                }
-            }
 
-            // 3. Activate the clicked tab
-            const selectedTab = evt.currentTarget;
-            selectedTab.classList.add("active");
 
-            const activeCircle = selectedTab.querySelector('.circle');
-            if (activeCircle) {
-                // REMOVE blue and navy, then add green as the "on" state
-                activeCircle.classList.remove('blue', 'navy');
-                activeCircle.classList.add('green');
-            }
 
-            // 4. Show the corresponding content
-            const target = document.getElementById(trailName);
-            if (target) {
-                target.style.display = "block";
-                target.classList.add("active");
-            }
-        } 
-    </script>
 </body>
 
 </html>

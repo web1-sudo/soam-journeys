@@ -73,43 +73,177 @@
     <header class="site-header">
         <nav class="navbar navbar-expand-lg soam-navbar" aria-label="Primary navigation">
             <div class="container soam-nav-container">
-                <a class="navbar-brand soam-brand" href="#" aria-label="SOAM Journeys home">
+                <a class="navbar-brand soam-brand" href="index.html" aria-label="SOAM Journeys home">
                     <img src="images/logo.svg" alt="SOAM Journeys" width="118" height="75">
                 </a>
 
-                <a class="soam-expert-badge soam-expert-badge-mobile" href="#contact"
+                <a class="soam-expert-badge soam-expert-badge-mobile" href="index.html#contact"
                     aria-label="Maharashtra and Goa Tour Experts">
                     <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109" height="66">
                 </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#primaryNavigation" aria-controls="primaryNavigation" aria-expanded="false"
                     aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
+                </button> -->
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
                 </button>
 
-                <div class="collapse navbar-collapse soam-nav-collapse" id="primaryNavigation">
+                <!-- <div class="collapse navbar-collapse soam-nav-collapse" id="primaryNavigation"> -->
+                <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav soam-nav-links">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#our-trips">Our Trips</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#itinerary">Itinerary</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#for">Who's it for?</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <!-- <li class="nav-item dropdown d-lg-block d-none">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Destinations
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="forts-and-sahyadri.html">Fort and Sahyadri</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="ellora-and-ajanta.html">Ellora and Ajanta</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="hill-stations.html">Hill Stations</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="konkan-coast.html">Konkan Coast</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="nashik.html">Nashik</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="pilgrimage.html">Pilgrimage</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="goa.html">Goa</a></li>
+
+                            </ul>
+                        </li> -->
+
+
+
+                        <li class="nav-item dropdown d-lg-block d-none soam-destination-dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Destinations
+                            </a>
+
+                            <!-- Custom Mega Dropdown -->
+                            <div class="dropdown-menu soam-mega-menu border-0" aria-labelledby="navbarDropdown">
+
+                                <div class="container">
+                                    <div class="row justify-content-center">
+
+                                        <!-- Column 1 -->
+                                        <div class="col-lg-4">
+                                            <a href="forts-and-sahyadri.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/1.png" alt="">
+                                                <span>Forts & Sahyadri</span>
+                                            </a>
+
+                                            <a href="konkan-coast.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/4.png" alt="">
+                                                <span>Konkan Coast</span>
+                                            </a>
+
+                                            <a href="goa.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/7.png" alt="">
+                                                <span>Goa</span>
+                                            </a>
+                                        </div>
+
+                                        <!-- Column 2 -->
+                                        <div class="col-lg-4">
+                                            <a href="ellora-and-ajanta.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/2.png" alt="">
+                                                <span>Ellora & Ajanta</span>
+                                            </a>
+
+                                            <a href="nashik.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/5.png" alt="">
+                                                <span>Nashik Wine</span>
+                                            </a>
+                                        </div>
+
+                                        <!-- Column 3 -->
+                                        <div class="col-lg-4">
+                                            <a href="hill-stations.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/3.png" alt="">
+                                                <span>Hill Stations</span>
+                                            </a>
+
+                                            <a href="pilgrimage.html" class="soam-destination-item">
+                                                <img src="images/dropdoun/6.png" alt="">
+                                                <span>Pilgrimage</span>
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="forts-and-sahyadri.html">Fort
+                                and
+                                Sahyadri</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="ellora-and-ajanta.html">Ellora
+                                and
+                                Ajanta</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="hill-stations.html">Hill
+                                Stations</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="konkan-coast.html">Konkan
+                                Coast</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="nashik.html">Nashik</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="pilgrimage.html">Pilgrimage</a>
+                        </li>
+                        <li class="nav-item d-lg-none d-block"><a class="nav-link" href="goa.html">Goa</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item">
+                            <a class="soam-expert-badge soam-expert-badge-desktop" href="index.html#contact"
+                                aria-label="Maharashtra and Goa Tour Experts">
+                                <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109"
+                                    height="66">
+                            </a>
+                        </li>
+
+
+
+
                     </ul>
 
-                    <a class="soam-expert-badge soam-expert-badge-desktop" href="#contact"
-                        aria-label="Maharashtra and Goa Tour Experts">
-                        <img src="images/unit-1.png" alt="Exclusive Maharashtra & Goa Tour Experts" width="109"
-                            height="66">
-                    </a>
+
                 </div>
             </div>
         </nav>
     </header>
 
     <main>
-        <section class="hero" id="home">
+
+        <section class="hero d-lg-block d-none" id="home">
             <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel"
                 data-bs-interval="4500" data-bs-pause="false">
                 <div class="carousel-inner">
@@ -161,11 +295,71 @@
                 </label>
                 <label>
                     <span>Start Date</span>
-                    <input type="text" placeholder="MM / DD / YY">
+                    <input type="date" placeholder="MM / DD / YY">
                 </label>
                 <label>
                     <span>End Date</span>
-                    <input type="text" placeholder="MM / DD / YY">
+                    <input type="date" placeholder="MM / DD / YY">
+                </label>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        <section class="hero d-lg-none d-block" id="home">
+            <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel"
+                data-bs-interval="4500" data-bs-pause="false">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="hero-bg" src="images/Maharashtra2.png" alt="Maharashtra and Goa travel collage">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="hero-bg" src="images/Goa1.png" alt="Maharashtra and Goa travel collage variation">
+                    </div>
+                </div>
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="script-title hero-script">Explore</p>
+                    <h1>Maharashtra &amp; Goa<br>- Seamlessly</h1>
+                    <p>End-to-end travel experiences, thoughtfully curated by experts who understand every route, every
+                        stay, and every hidden gem.</p>
+                    <div class="hero-actions">
+                        <a class="btn-primary-soam open-popup-btn" id="openPopup">Plan Your
+                            Trip</a>
+
+                        <!-- <a href="javascript:void(0)" class="btn-primary-soam" id="openPopup">
+                            Plan Your Trip
+                        </a> -->
+                        <a class="btn-whatsapp"
+                            href="https://wa.me/919326262639?text=Hello%20I%20want%20to%20know%20more" target="_blank">
+                            <img src="images/whatsapp.png" alt="" width="16" height="16">
+                            93 262 62639
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="booking-form" aria-label="Trip inquiry form">
+                <label>
+                    <span>Type of Travel</span>
+                    <select>
+                        <option>Forts and Sahyadri</option>
+                        <option>Ellora &amp; Ajanta</option>
+                        <option>Hill Stations</option>
+                        <option>Konkan Coast</option>
+                        <option>Goa</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Guests</span>
+                    <input type="number" value="0" min="0">
+                </label>
+                <label>
+                    <span>Start Date</span>
+                    <input type="date" placeholder="MM / DD / YY">
+                </label>
+                <label>
+                    <span>End Date</span>
+                    <input type="date" placeholder="MM / DD / YY">
                 </label>
                 <button type="submit">Submit</button>
             </form>
@@ -183,7 +377,7 @@
                 <h3>Travel Without the Hassle</h3>
                 <p>
                     Planning a trip involves multiple decisions—routes, stays, local logistics, and timing.
-                    <br> SOAM Journeys simplifies it all with complete, end-to-end travel management.
+                    <br class="desktop-br"> SOAM Journeys simplifies it all with complete, end-to-end travel management.
                 </p>
                 <p>
                     We design and execute journeys that are smooth, reliable, and thoughtfully planned.
@@ -191,19 +385,19 @@
                 <div class="why-grid">
                     <article>
                         <img src="images/Global Expertise 1.png" alt="">
-                        <h4>End-to-end planning: travel, stay, and sightseeing</h4>
+                        <h4>End-to-end planning: travel, <br class="desktop-br"> stay, and sightseeing</h4>
                     </article>
                     <article>
                         <img src="images/travel-outline-icon-8-05 1.png" alt="">
-                        <h4>Expert-curated itineraries <br> across Maharashtra &amp; Goa</h4>
+                        <h4>Expert-curated itineraries <br class="desktop-br"> across Maharashtra &amp; Goa</h4>
                     </article>
                     <article>
                         <img src="images/travel-outline-icon-8-03 1.png" alt="">
-                        <h4>Strong local network and on-ground coordination</h4>
+                        <h4>Strong local network and <br class="desktop-br"> on-ground coordination</h4>
                     </article>
                     <article style="border-right: none;">
                         <img src="images/travel-outline-icon-8-04 1.png" alt="">
-                        <h4>Customised trips for families, groups, and corporates</h4>
+                        <h4>Customised trips for families, <br class="desktop-br"> groups, and corporates</h4>
                     </article>
                 </div>
                 <!-- <a class="btn-primary-soam" id="openPopupBtn">Talk to a Travel Expert</a> -->
@@ -225,16 +419,18 @@
                     <div class="trip-copy">
                         <p class="script-title"> Forts &amp; Sahyadri</p>
 
-                        <h3>Trek the Sahyadris.
+                        <h3>Trek the Sahyadris. <br class="desktop-br">
                             We Handle the Rest.</h3>
                         <p>
-                            Routes, stays, and meals - all taken care of. <br> From historic forts to scenic mountain
+                            Routes, stays, and meals - all taken care of. <br class="desktop-br"> From historic forts to
+                            scenic mountain
                             trails,
                             experience the Sahyadris
                             while we manage
                             every detail end-to-end.
                         </p>
-                        <a class="btn-primary-soam" href="forts-and-sahyadri.html">Book your adventure</a>
+                        <a class="btn-primary-soam" target="_blank" href="forts-and-sahyadri.html">Book your
+                            adventure</a>
                     </div>
                     <img src="images/trip-forts.png" alt="Forts and Sahyadri trip">
                 </article>
@@ -243,11 +439,14 @@
                     <div class="trip-copy">
                         <p class="script-title">Ellora &amp; Ajanta</p>
                         <h3>Explore History, Effortlessly</h3>
-                        <p>Travel, stay, and guided tours - all planned.Discover the legacy of ancient India through
+                        <p>Travel, stay, and guided tours - all planned. <br class="desktop-br"> Discover the legacy of
+                            ancient India
+                            through <br class="desktop-br">
                             seamless itineraries and
-                            expert-guided experiences.
+                            expert-guided <br class="desktop-br"> experiences.
                         </p>
-                        <a class="btn-primary-soam" href="ellora-and-ajanta.html">Plan Your Heritage Trip</a>
+                        <a class="btn-primary-soam" target="_blank" href="ellora-and-ajanta.html">Plan Your Heritage
+                            Trip</a>
                     </div>
                     <img src="images/trip-caves.png" alt="Ellora and Ajanta trip">
                 </article>
@@ -257,11 +456,14 @@
                         <p class="script-title">Hill Stations</p>
                         <h3>Your Perfect Hill Escape, Planned</h3>
                         <p>
-                            No booking hassles. No stress.From Lonavala to Mahabaleshwar, enjoy peaceful hill getaways
-                            with every aspect managed
+                            No booking hassles. No stress. <br class="desktop-br"> From Lonavala to Mahabaleshwar, enjoy
+                            <br class="desktop-br"> peaceful hill
+                            getaways
+                            with every aspect <br class="desktop-br"> managed
                             for you.
                         </p>
-                        <a class="btn-primary-soam" href="hill-stations.html">Book Your Weekend Escape</a>
+                        <a class="btn-primary-soam" target="_blank" href="hill-stations.html">Book Your Weekend
+                            Escape</a>
                     </div>
                     <img src="images/trip-hill-stations.png" alt="Hill station trip">
                 </article>
@@ -271,11 +473,12 @@
                         <p class="script-title">Konkan Coast</p>
                         <h3>Konkan, Without the Chaos</h3>
                         <p>
-                            Hidden gems with hassle-free travel.Explore pristine beaches, coastal villages, and sea
-                            forts through curated journeys
+                            Hidden gems with hassle-free travel. <br class="desktop-br">
+                            Explore pristine beaches, coastal villages, <br class="desktop-br"> and sea
+                            forts through curated journeys <br class="desktop-br">
                             designed for comfort and discovery.
                         </p>
-                        <a class="btn-primary-soam" href="konkan-coast.html">Explore Konkan Packages</a>
+                        <a class="btn-primary-soam" target="_blank" href="konkan-coast.html">Explore Konkan Packages</a>
                     </div>
                     <img src="images/trip-konkan.png" alt="Konkan coast trip">
                 </article>
@@ -283,12 +486,15 @@
                 <article class="trip-row">
                     <div class="trip-copy">
                         <p class="script-title">Nashik</p>
-                        <h3>Wine Weekends,
+                        <h3>Wine Weekends, <br class="desktop-br">
                             Perfectly Planned</h3>
-                        <p>Sip, stay, and unwind.Enjoy vineyard tours, wine tastings, and premium stays while we take
-                            care of the logistics
+                        <p>Sip, stay, and unwind. <br class="desktop-br"> Enjoy vineyard tours, wine tastings, and <br
+                                class="desktop-br"> premium stays while
+                            we
+                            take
+                            care of the <br class="desktop-br"> logistics
                         </p>
-                        <a class="btn-primary-soam" href="nashik.html">Book Your Wine Experience</a>
+                        <a class="btn-primary-soam" target="_blank" href="nashik.html">Book Your Wine Experience</a>
                     </div>
                     <img src="images/trip-nashik.png" alt="Nashik wine country trip">
                 </article>
@@ -296,14 +502,16 @@
                 <article class="trip-row trip-row-reverse">
                     <div class="trip-copy">
                         <p class="script-title">Pilgrimage</p>
-                        <h3>Travel with Faith. <br>
+                        <h3>Travel with Faith. <br class="desktop-br">
                             We Handle the Journey.</h3>
                         <p>
-                            Comfortable, organised, and reliable.From Ashtavinayak to Jyotirlingas, focus on devotion
+                            Comfortable, organised, and reliable. <br class="desktop-br"> From Ashtavinayak to
+                            Jyotirlingas, focus on <br class="desktop-br">
+                            devotion
                             while we manage travel,
-                            stays, and planning.
+                            stays, and <br class="desktop-br"> planning.
                         </p>
-                        <a class="btn-primary-soam" href="pilgrimage.html">Plan Your Pilgrimage</a>
+                        <a class="btn-primary-soam" target="_blank" href="pilgrimage.html">Plan Your Pilgrimage</a>
                     </div>
                     <img src="images/trip-pilgrimage.png" alt="Pilgrimage trip">
                 </article>
@@ -313,11 +521,12 @@
                         <p class="script-title">Goa</p>
                         <h3>Beach Trips, Done Right</h3>
                         <p>
-                            Flights, stays, and experiences - all arranged.From relaxed beach holidays to vibrant
-                            nightlife, your Goa trip is
+                            Flights, stays, and experiences - all arranged. <br class="desktop-br"> From relaxed beach
+                            holidays to vibrant
+                            nightlife, <br class="desktop-br"> your Goa trip is
                             customised to your preferences.
                         </p>
-                        <a class="btn-primary-soam" href="goa.html">Plan Your Goa Trip</a>
+                        <a class="btn-primary-soam" target="_blank" href="goa.html">Plan Your Goa Trip</a>
                     </div>
                     <img src="images/trip-goa.png" alt="Goa trip">
                 </article>
@@ -326,7 +535,7 @@
 
         <section class="blue-section itinerary-section" id="itinerary">
             <div class="container itinerary-layout">
-                <img class="itinerary-person" src="images/itinerary-traveller.png" alt="Traveller with luggage">
+
                 <div class="itinerary-copy text-center">
                     <h2>Itinerary</h2>
                     <h3>2N / 3N / 4N Trips - Designed Your Way</h3>
@@ -343,10 +552,14 @@
                         </article>
                     </div>
                     <!-- <a class="btn-primary-soam" id="tripPopupOpen">Talk to a Travel Expert</a> -->
-                    <a href="javascript:void(0)" class="btn-primary-soam" id="tripPopupOpen">
-                        Talk to a Travel Expert
-                    </a>
+                    <div class="btn-tripPopupOpen">
+                        <a href="javascript:void(0)" class="btn-primary-soam" id="tripPopupOpen">
+                            Talk to a Travel Expert
+                        </a>
+                    </div>
+
                 </div>
+                <img class="itinerary-person" src="images/itinerary-traveller.png" alt="Traveller with luggage">
             </div>
         </section>
 
@@ -400,13 +613,17 @@
             <div class="footer-bottom">
                 <p>A joint venture of 18 Travels Pvt. Ltd. and Remarkable Journeys Pvt. Ltd.</p>
                 <p>Copyright <span id="year"></span> Soam Journeys. All Rights Reserved. <a href="#">Privacy Policy</a>
-                    | <a href="#">Terms
-                        &amp; Conditions</a></p>
+                    <span style="opacity: 0.3;"> | </span> <a href="#">Terms
+                        &amp; Conditions</a>
+                </p>
                 <div class="social-links">
-                    <a href="#" aria-label="Instagram"><img src="images/instagram-circle 1.png" alt=""></a>
-                    <a href="#" aria-label="Facebook"><img src="images/facebook 1.png" alt=""></a>
-                    <a href="#" aria-label="Youtube"><img src="images/youtube-circle 1.png" alt=""></a>
-                    <a href="#" aria-label="LinkedIn"><img src="images/linkedin-circle 1.png" alt=""></a>
+                    <a href="https://www.instagram.com/soamjourneys/" target="_blank" aria-label="Instagram"><img
+                            src="images/instagram-circle 1.png" alt=""></a>
+                    <a href="https://www.facebook.com/share/1BEmxJTWU9/
+" target="_blank" aria-label="Facebook"><img src="images/facebook 1.png" alt=""></a>
+                    <a href="#" target="_blank" aria-label="Youtube"><img src="images/youtube-circle 1.png" alt=""></a>
+                    <a href="https://www.linkedin.com/company/soam-journeys/?viewAsMember=true
+" aria-label="LinkedIn" target="_blank"><img src="images/linkedin-circle 1.png" alt=""></a>
                 </div>
             </div>
         </div>
@@ -444,7 +661,6 @@
         </div>
 
     </div>
-
 
 
     <!-- POPUP 2 -->
